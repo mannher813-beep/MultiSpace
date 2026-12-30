@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MultiSpace</string>
+    <string name="app_tagline">Ton écran. Ton espace multitâche.</string>
+
+    <string name="section_workspace">ESPACE MULTITÂCHE</string>
+    <string name="section_favorites">FAVORIS DU DOCK</string>
+    <string name="section_apps">APPLICATIONS</string>
+    <string name="section_settings">PERSONNALISATION DU DOCK</string>
+
+    <string name="dock_status_active">Barre active</string>
+    <string name="dock_status_inactive">Barre inactive</string>
+    <string name="dock_description">Accède à tes applications favorites depuis une bulle ou une barre flottante.</string>
+
+    <string name="action_grant_overlay">Autoriser l\'affichage par-dessus</string>
+    <string name="action_enable_dock">Activer la barre flottante</string>
+    <string name="action_disable_dock">Désactiver la barre flottante</string>
+    <string name="action_open">Ouvrir</string>
+    <string name="action_stop">Arrêter</string>
+    <string name="action_battery_settings">Optimisation batterie</string>
+    <string name="action_clear_search">Effacer la recherche</string>
+    <string name="action_pin_favorite">Épingler aux favoris</string>
+    <string name="action_unpin_favorite">Retirer des favoris</string>
+    <string name="action_move_up">Monter</string>
+    <string name="action_move_down">Descendre</string>
+    <string name="action_open_multispace">Ouvrir MultiSpace</string>
+    <string name="action_collapse_dock">Replier en bulle</string>
+    <string name="action_expand_dock">Ouvrir le panneau</string>
+    <string name="action_close_dock">Fermer la barre</string>
+
+    <string name="overlay_granted">Autorisation de superposition accordée.</string>
+    <string name="overlay_missing">Autorisation requise pour afficher la barre par-dessus les apps.</string>
+    <string name="battery_unrestricted">Batterie : non restreinte.</string>
+    <string name="battery_restricted">Désactive la restriction batterie pour éviter l\'arrêt sur HiOS/Android.</string>
+
+    <string name="filter_all">Toutes</string>
+    <string name="filter_favorites">Favoris</string>
+    <string name="filter_recent">Récentes</string>
+
+    <string name="search_placeholder">Rechercher une application…</string>
+    <string name="apps_count_plural">%1$d applications</string>
+    <string name="apps_count_single">1 application</string>
+    <string name="apps_loading">Chargement des applications…</string>
+    <string name="empty_search">Aucune application trouvée.</string>
+    <string name="empty_favorites">Appuie sur l\'étoile d\'une application pour l\'épingler au dock.</string>
+    <string name="empty_recent">Les applications lancées depuis MultiSpace apparaîtront ici.</string>
+
+    <string name="setting_start_collapsed">Démarrer en bulle discrète</string>
+    <string name="setting_adjacent_launch">Tenter le lancement multifenêtres</string>
+    <string name="setting_adjacent_hint">Utilise le mode adjacent Android lorsque la surcouche et l\'app le supportent.</string>
+    <string name="setting_opacity">Opacité du dock : %1$d %%</string>
+
+    <string name="dock_favorites_title">Favoris</string>
+    <string name="dock_recent_title">Récentes</string>
+    <string name="dock_default_title">Raccourcis</string>
+
+    <string name="notif_channel_name">MultiSpace flottant</string>
+    <string name="notif_channel_desc">Garde la barre flottante active pendant l\'utilisation d\'autres apps.</string>
+    <string name="notif_title">MultiSpace actif</string>
+    <string name="notif_text">Appuie pour ouvrir MultiSpace ou gérer la barre.</string>
+
+    <string name="qs_tile_label">MultiSpace</string>
+    <string name="qs_tile_on">Active</string>
+    <string name="qs_tile_off">Inactive</string>
+    <string name="qs_tile_no_perm">Autoriser overlay</string>
+
+    <string name="error_launch_app">Impossible d\'ouvrir %1$s.</string>
+    <string name="error_overlay_required">Autorise d\'abord l\'affichage par-dessus les applications.</string>
+    <string name="cd_app_icon">Icône de %1$s</string>
+    <string name="cd_multispace_bubble">Bulle MultiSpace</string>
+</resources>

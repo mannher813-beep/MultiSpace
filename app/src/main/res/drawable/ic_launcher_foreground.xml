@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left main window pane -->
+    <path
+        android:fillColor="#3978F6"
+        android:pathData="M29,30C29,27.24 31.24,25 34,25H54C56.76,25 59,27.24 59,30V78C59,80.76 56.76,83 54,83H34C31.24,83 29,80.76 29,78V30Z" />
+    <!-- Top right secondary pane -->
+    <path
+        android:fillColor="#8EB1FF"
+        android:pathData="M64,30C64,27.24 66.24,25 69,25H74C76.76,25 79,27.24 79,30V49C79,51.76 76.76,54 74,54H69C66.24,54 64,51.76 64,49V30Z" />
+    <!-- Bottom right floating pane -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,63C64,60.24 66.24,58 69,58H74C76.76,58 79,60.24 79,63V78C79,80.76 76.76,83 74,83H69C66.24,83 64,80.76 64,78V63Z" />
+    <!-- Subtle inner highlight bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.88"
+        android:pathData="M36,34H52C53.1,34 54,34.9 54,36C54,37.1 53.1,38 52,38H36C34.9,38 34,37.1 34,36C34,34.9 34.9,34 36,34Z" />
+</vector>

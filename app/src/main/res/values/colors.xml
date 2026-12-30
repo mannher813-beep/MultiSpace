@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ms_navy">#101827</color>
+    <color name="ms_navy_dark">#0B111C</color>
+    <color name="ms_panel">#1B2738</color>
+    <color name="ms_panel_elevated">#24344B</color>
+    <color name="ms_blue">#3978F6</color>
+    <color name="ms_blue_soft">#8EB1FF</color>
+    <color name="ms_green">#34D399</color>
+    <color name="ms_amber">#FBBF24</color>
+    <color name="ms_text_primary">#FFFFFF</color>
+    <color name="ms_text_secondary">#9EACC1</color>
+</resources>
